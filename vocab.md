@@ -441,3 +441,5 @@ A collection of words and phrases that I find interesting.
 * prodrome - an early symptom warning of the onset of a disease (medical term)
 * tendentious - marked by a tendency in favor of a particular point of view; biased
 * assiduous - showing great care, attention, and effort
+* mordant - biting, caustic, sarcastic
+* perseverate - extraordinary and lasting obsession to a detail or occurrence that others consider minor.
