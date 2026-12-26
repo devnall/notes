@@ -443,3 +443,4 @@ A collection of words and phrases that I find interesting.
 * assiduous - showing great care, attention, and effort
 * mordant - biting, caustic, sarcastic
 * perseverate - extraordinary and lasting obsession to a detail or occurrence that others consider minor.
+* tittynope - a small amount left over; a modicum
